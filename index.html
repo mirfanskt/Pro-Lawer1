@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مرزا سہیل اکرام ایڈووکیٹ - ماہر قانون</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="main-header" class="header">
+        <div class="container header-container">
+            <!-- As per prompt: Logo left, Nav right. We manage this with flex direction row-reverse in RTL -->
+            <div class="logo-area" dir="ltr">
+                <a href="#" class="logo">
+                    <span class="logo-name">Mirza Sohail Akram</span> 
+                    <span class="logo-title">Advocate</span>
+                </a>
+            </div>
+            
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="main-nav" id="main-nav">
+                <ul id="nav-list">
+                    <!-- Populated by JS -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero fade-in">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h2 class="hero-subtitle" id="hero-subtitle">--</h2>
+                <h1 class="hero-title" id="hero-title">--</h1>
+                <p class="hero-desc" id="hero-desc">--</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary" id="hero-cta">--</a>
+                    <a href="#services" class="btn btn-outline">ہماری خدمات</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section fade-in">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="section-title" id="about-title">--</h2>
+                        <div class="divider"></div>
+                        <p class="section-desc" id="about-desc">--</p>
+                    </div>
+                    <div class="about-stats" id="about-stats">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section bg-light fade-in">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title" id="services-title">--</h2>
+                    <div class="divider mx-auto"></div>
+                </div>
+                <div class="services-grid" id="services-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section fade-in">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title" id="contact-title">--</h2>
+                    <div class="divider mx-auto"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt config-icon"></i>
+                            <h3 class="info-title">آفس کا پتہ</h3>
+                            <p id="contact-address">--</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-phone-alt config-icon"></i>
+                            <h3 class="info-title">فون نمبر</h3>
+                            <p id="contact-phone" dir="ltr">--</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-envelope config-icon"></i>
+                            <h3 class="info-title">ای میل</h3>
+                            <p id="contact-email">--</p>
+                        </div>
+                        
+                        <!-- WhatsApp Button -->
+                        <a href="#" target="_blank" id="whatsapp-btn" class="whatsapp-btn">
+                            <i class="fab fa-whatsapp"></i> واٹس ایپ پر پیغام بھیجیں
+                        </a>
+                    </div>
+                    <div class="contact-form-container">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">پورا نام</label>
+                                <input type="text" id="name" required placeholder="اپنا نام درج کریں">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">فون نمبر</label>
+                                <input type="tel" id="phone" required placeholder="اپنا فون نمبر درج کریں" dir="ltr">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">پیغام / قانونی مسلہ</label>
+                                <textarea id="message" rows="5" required placeholder="اپنا پیغام یہاں لکھیں..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">پیغام بھیجیں</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">Mirza Sohail Akram <span>Advocate</span></h3>
+                    <p id="footer-desc">Professional Legal Services.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>فوری لنکس</h4>
+                    <ul id="footer-nav">
+                        <li><a href="#home">ہوم</a></li>
+                        <li><a href="#about">تعارف</a></li>
+                        <li><a href="#services">خدمات</a></li>
+                        <li><a href="#contact">رابطہ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>ہمیں فالو کریں</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p id="footer-copyright">--</p>
+                <p id="footer-disclaimer" class="disclaimer">--</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
