@@ -22,6 +22,9 @@ function populateData() {
 
     // Hero
     document.getElementById('hero-title').textContent = siteData.hero.title;
+    if (document.getElementById('hero-designation')) {
+        document.getElementById('hero-designation').textContent = siteData.hero.designation;
+    }
     document.getElementById('hero-subtitle').textContent = siteData.hero.subtitle;
     document.getElementById('hero-desc').textContent = siteData.hero.desc;
     document.getElementById('hero-cta').textContent = siteData.hero.cta;
